@@ -37,10 +37,22 @@
       "fileName": "create-warheads-0.21.0.jar"
     },
     {
+      "projectID": 1841931,
+      "fileID": 10510315,
+      "url": "https://mediafilez.forgecdn.net/files/10510/315/decomas-neoforge-1.21.1-1.0.11.jar",
+      "fileName": "decomas-neoforge-1.21.1-1.0.11.jar"
+    },
+    {
+      "projectID": 1875935,
+      "fileID": 10345952,
+      "url": "https://mediafilez.forgecdn.net/files/10345/952/dreamsmenu-neoforge-1.3.6-1.21.1.jar",
+      "fileName": "dreamsmenu-neoforge-1.3.6-1.21.1.jar"
+    },
+    {
       "projectID": 559312,
-      "fileID": 10066346,
-      "url": "https://mediafilez.forgecdn.net/files/10066/346/easy_npc_bundle-neoforge-1.21.1-7.22.2.jar",
-      "fileName": "easy_npc_bundle-neoforge-1.21.1-7.22.2.jar"
+      "fileID": 10507519,
+      "url": "https://mediafilez.forgecdn.net/files/10507/519/easy_npc_bundle-neoforge-1.21.1-7.24.0.jar",
+      "fileName": "easy_npc_bundle-neoforge-1.21.1-7.24.0.jar"
     },
     {
       "projectID": 448233,
@@ -65,12 +77,6 @@
       "fileID": 6177352,
       "url": "https://mediafilez.forgecdn.net/files/6177/352/%5B1.21.1%5D%20Simply%20Light%20Sources%20v1.3.0%20%28NeoForge%29.jar",
       "fileName": "[1.21.1] Simply Light Sources v1.3.0 (NeoForge).jar"
-    },
-    {
-      "projectID": 883166,
-      "fileID": 9114358,
-      "url": "https://mediafilez.forgecdn.net/files/9114/358/Stellarity-3.1.0.jar",
-      "fileName": "Stellarity-3.1.0.jar"
     },
     {
       "projectID": 401458,
